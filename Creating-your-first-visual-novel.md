@@ -10,6 +10,8 @@ To create your first visual novel with Project DVN simply follow this guide.
 
 You may skip downloading the D compiler and dub if you don't wish to modify any code and only wish to script your visual novel.
 
+In that case skip **Building and running** and go straight to https://github.com/ProjectDVN/dvn/wiki/Creating-your-first-visual-novel#1-change-titles
+
 ### Building and running
 
 For Windows you can simply run the **build.bat** script which will automatically build the project for you.
