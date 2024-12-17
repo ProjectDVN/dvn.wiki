@@ -6,7 +6,7 @@ You may add folders to keep your files structured etc.
 
 *main* is by default the main script executed when a new game is started.
 
-Example:
+## Example
 
 ```ini
 [main]
