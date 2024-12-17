@@ -28,7 +28,7 @@ public final class Events : DvnEvents
 	final:
 	override void renderGameViewCharacterName(SceneCharacterName characterName, Label label, Panel panel)
 	{
-		panel.position = IntVector(150, 150); // The name panel will always be displayed at 150x150
+		panel.position = IntVector(150, 150); // The name panel will always be displayed at 150,150
 	}
 }
 ```
