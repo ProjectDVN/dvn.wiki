@@ -36,11 +36,11 @@ charName=Ryo
 text:school=... Tomorrow is a new day, back in my old school. I wonder how everything will be then...
 ```
 
+## Properties
+
 Properties that must be present every time are:
 
 * text, option or act.
-
-## Properties
 
 *background=VALUE* where *VALUE* is the name given for a background entry within the resource file data/game/backgrounds.json
 
