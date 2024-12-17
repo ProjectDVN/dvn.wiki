@@ -40,7 +40,7 @@ Properties that must be present every time are:
 
 * text, option or act.
 
-#### Properties
+## Properties
 
 *background=VALUE* where *VALUE* is the name given for a background entry within the resource file data/game/backgrounds.json
 
