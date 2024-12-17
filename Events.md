@@ -133,7 +133,7 @@ public final class Events : DvnEvents
 
 	public:
 	final:
-	// override events here ...
+	// Adds a logo to the act view
 	override void renderActTitleLabel(Label label)
 	{
 		auto window = label.window;
@@ -145,6 +145,7 @@ public final class Events : DvnEvents
 		logoImage.show();
 	}
 
+	// Changes the color of the save button
 	override void renderGameViewSaveButton(Button button)
 	{
 		button.defaultPaint.backgroundColor = buttonBackgroundColor.getColorByHex;
@@ -165,7 +166,8 @@ public final class Events : DvnEvents
 		button.restyle();
 		button.show();
 	}
-	
+
+	// Changes the color of the exit button
 	override void renderGameViewExitButton(Button button)
 	{
 		button.defaultPaint.backgroundColor = buttonBackgroundColor.getColorByHex;
@@ -186,7 +188,8 @@ public final class Events : DvnEvents
 		button.restyle();
 		button.show();
 	}
-	
+
+	// Changes the color of the settings button
 	override void renderGameViewSettingsButton(Button button)
 	{
 		button.defaultPaint.backgroundColor = buttonBackgroundColor.getColorByHex;
