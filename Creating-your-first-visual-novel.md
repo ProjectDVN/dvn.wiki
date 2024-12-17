@@ -29,14 +29,7 @@ For events you can use in your code etc. please see: https://github.com/ProjectD
 * Open build/client/data/settings.json
 * Change "title" and "loadTitle" to whatever you desire.
 
-## 2. Change save data
-
-* Open build/client/data/settings.json
-* Change "saveBackground" and "saveMusic" to match the resources given for your first scene.
-
-**Note: This can be done when you have added backgrounds and music. It doesn't have to be done now.**
-
-## 3. Changing main backgrounds
+## 2. Changing main backgrounds
 
 * Open build/client/data/backgrounds
 * Change the two black images to images you desire.
@@ -45,21 +38,21 @@ For events you can use in your code etc. please see: https://github.com/ProjectD
 
 **main.png** is used for the main menu, settings menu and by default the act screen
 
-## 4. Changing logo
+## 3. Changing logo
 
 * Open build/client/data/game/images
 * Change logo.png to your desired image
 * Open build/client/data/resources/main.json
 * Change the size of the "Logo" entry to the size of your logo.
 
-## 5. Changing game background
+## 4. Changing game background
 
 * Open build/client/data/game/backgrounds/bg.png
 * Change it to your desired image
 
 **Note: It's important the image has the size 1280x720 for it to work optimally.
 
-## 6. Changing character
+## 5. Changing character
 
 * Open build/client/data/game/characters/Stickman.png
 * Change it to your desired image
@@ -68,14 +61,14 @@ For events you can use in your code etc. please see: https://github.com/ProjectD
 
 **Note: If you change name of *Stickman.png* then you must also change the path in *characters.json***
 
-## 7. Creating your first script
+## 6. Creating your first script
 
 * Open build/client/data/game/scripts/main.vns
 * Change **background** to match your given background resource.
 * Change **char** to match your given character resource.
 * Change "Hello World!" to something else such as "Hello DVN!".
 
-## 8. Running your visual novel
+## 7. Running your visual novel
 
 * Open build/client/DVN.exe
 
