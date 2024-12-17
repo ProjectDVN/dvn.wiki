@@ -211,6 +211,7 @@ public final class Events : DvnEvents
 		button.show();
 	}
 
+	// Changes the color of the settings dropdowns
 	override void renderSettingsDropDown(DropDown dropdown)
 	{
 		dropdown.defaultPaint.backgroundColor = dropDownBackgroundColor.getColorByHex;
