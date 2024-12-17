@@ -5,7 +5,7 @@
 Example of music.json
 
 ```
-`{
+{
 	"Music": "data/music/music.mp3",
 	"Sound": "data/music/sound.wav"
 }
