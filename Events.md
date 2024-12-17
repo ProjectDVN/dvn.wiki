@@ -45,7 +45,7 @@ Full event function list:
 void loadingGame() {}
 // Called when the game has loaded
 void loadedGame() {}
-// Called when a game is being saved
+// Called when a game is being saved (Requires import dvn.gamesettings)
 void savingGame(SaveFile[string] saves, SaveFile saveFile) {}
 
 // Act View
