@@ -116,7 +116,7 @@ void renderSettingsDropDown(DropDown dropdown) {}
 
 Here's an example used in production by a visual novel that uses Project DVN.
 
-```
+```d
 private const buttonBackgroundColor = "f48fb1";
 private const buttonBackgroundBottomColor = "f06292";
 private const buttonBorderColor = "ec407a";
