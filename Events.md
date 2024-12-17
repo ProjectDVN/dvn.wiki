@@ -45,6 +45,8 @@ Full event function list:
 void loadingGame() {}
 // Called when the game has loaded
 void loadedGame() {}
+// Called when a game is being saved
+void savingGame(SaveFile[string] saves, SaveFile saveFile) {}
 
 // Act View
 // Called when the act view begins to be displayed
