@@ -18,6 +18,8 @@ For Windows you can simply run the **build.bat** script which will automatically
 
 For other platforms such as Linux/macOS please compile using ex. `dub build -a=x86_64` on the correct folder.
 
+You must modify dub.json to suit your platform, if you're not on Windows.
+
 You may inspect build.bat and copy the behavior manually.
 
 **Note: This step is only required if you downloaded a d compiler, dub and wish to modify any code.**
