@@ -1,0 +1,1 @@
+Don't forget to check out [Creating Your First Visual Novel](https://github.com/ProjectDVN/dvn/wiki/2.-Creating-your-first-visual-novel) if you're new here and seeking help.
