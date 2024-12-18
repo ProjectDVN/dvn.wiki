@@ -15,3 +15,5 @@ It's basically just a brainstorming list.
 * Dialogue history (Should be disabled by default - should be per save - ex. data/history/{saveid}.txt)
 * Ability to change buttons with images in the game view
 * Ability to change panel / name panel to images without resorting to event handling and coding.
+* Function to go back to last scene (useful for custom views)
+* Ability to display custom views in script files (Ex. adding a minigame view etc.)
