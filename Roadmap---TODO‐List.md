@@ -17,3 +17,5 @@ It's basically just a brainstorming list.
 * Ability to change panel / name panel to images without resorting to event handling and coding.
 * Function to go back to last scene (useful for custom views)
 * Ability to display custom views in script files (Ex. adding a minigame view etc.)
+* Scrollable settings view (allowing for many more settings to be added)
+* More character positions like (bottomSlightLeft, bottomSlightRight etc.) - these are useful to not show characters entirely left of the screen, but just a little bit. This allows for ex. two characters being displayed left and right center.
