@@ -8,7 +8,7 @@ Yes. Project DVN is completely free to use both for personal and commercial proj
 
 ### How do I get started with Project DVN?
 
-Please take a look at this wiki page: https://dvn-docs.readthedocs.io/en/latest/getting-started.html
+Please take a look at this page in the documentation: https://dvn-docs.readthedocs.io/en/latest/getting-started.html
 
 ### Why should I use Project DVN?
 
