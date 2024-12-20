@@ -1,5 +1,7 @@
 Welcome to the Project DVN wiki!
 
-Here you'll find a lot of different information about Project DVN and how to use it.
+Here you'll find some information about Project DVN such as the roadmap and about page.
+
+For documentation see: https://dvn-docs.readthedocs.io/
 
 For the roadmap of Project DVN check out https://github.com/ProjectDVN/dvn/wiki/Roadmap---TODO%E2%80%90List
